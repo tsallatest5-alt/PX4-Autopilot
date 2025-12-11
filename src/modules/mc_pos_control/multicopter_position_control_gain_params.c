@@ -42,7 +42,7 @@
  * @increment 0.1
  * @group Multicopter Position Control
  */
-PARAM_DEFINE_FLOAT(MPC_Z_P, 1.f);
+PARAM_DEFINE_FLOAT(MPC_Z_P, 1.1f);
 
 /**
  * Proportional gain for horizontal position error
@@ -55,7 +55,7 @@ PARAM_DEFINE_FLOAT(MPC_Z_P, 1.f);
  * @increment 0.1
  * @group Multicopter Position Control
  */
-PARAM_DEFINE_FLOAT(MPC_XY_P, 0.95f);
+PARAM_DEFINE_FLOAT(MPC_XY_P, 1.0f);
 
 /**
  * Proportional gain for vertical velocity error
